@@ -1,0 +1,17 @@
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\bin\Debug\net8.0-windows\NotificadorInatividade.exe
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\bin\Debug\net8.0-windows\NotificadorInatividade.deps.json
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\bin\Debug\net8.0-windows\NotificadorInatividade.runtimeconfig.json
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\bin\Debug\net8.0-windows\NotificadorInatividade.dll
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\bin\Debug\net8.0-windows\NotificadorInatividade.pdb
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.FormularioPrincipal.resources
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.csproj.GenerateResource.cache
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.AssemblyInfoInputs.cache
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.AssemblyInfo.cs
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.csproj.CoreCompileInputs.cache
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.dll
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\refint\NotificadorInatividade.dll
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.pdb
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\NotificadorInatividade.genruntimeconfig.cache
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\ref\NotificadorInatividade.dll
+C:\git\notificador-inatividade\NotificadorInatividade\NotificadorInatividade\obj\Debug\net8.0-windows\Notifica.24643E64.Up2Date
