@@ -169,20 +169,24 @@ namespace NotificadorInatividade
                 corpo += programa.ToString() + "\r\n";
             }
 
-            try
+            Thread threadEmail = new Thread(() =>
             {
-                enviadorEmail.Enviar("[AFK] Inatividade longa detectada", corpo);
-                log.Registrar("E-mail de inatividade enviado");
-            }
-            catch (Exception ex)
-            {
-                string detalhe = ex.Message;
-                if (ex.InnerException != null)
+                try
                 {
-                    detalhe += " (" + ex.InnerException.Message + ")";
+                    enviadorEmail.Enviar("[AFK] Inatividade longa detectada", corpo);
+                    log.Registrar("E-mail de inatividade enviado");
                 }
-                log.Registrar("Falha ao enviar e-mail: " + detalhe);
-            }
+                catch (Exception ex)
+                {
+                    string detalhe = ex.Message;
+                    if (ex.InnerException != null)
+                    {
+                        detalhe += " (" + ex.InnerException.Message + ")";
+                    }
+                    log.Registrar("Falha ao enviar e-mail: " + detalhe);
+                }
+            });
+            threadEmail.Start();
         }
 
         private void MostrarAviso(int segundos)
@@ -196,8 +200,6 @@ namespace NotificadorInatividade
 
             avisoAberto = true;
 
-            // A caixa com DefaultDesktopOnly trava a thread que chama o Show até o usuário clicar em OK.
-            // Por isso ela abre numa thread separada, e a tela e o monitoramento continuam funcionando.
             Thread threadAviso = new Thread(() =>
             {
                 MessageBox.Show("Você está inativo há " + segundos + " segundos.", "Aviso de inatividade", MessageBoxButtons.OK, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button1, MessageBoxOptions.DefaultDesktopOnly);

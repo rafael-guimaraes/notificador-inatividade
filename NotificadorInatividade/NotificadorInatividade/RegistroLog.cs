@@ -2,6 +2,8 @@ namespace NotificadorInatividade
 {
     internal class RegistroLog
     {
+        private readonly object trava = new object();
+
         public string Caminho { get; private set; }
 
         public RegistroLog(string caminho)
@@ -15,7 +17,10 @@ namespace NotificadorInatividade
 
             try
             {
-                File.AppendAllText(Caminho, linha);
+                lock (trava)
+                {
+                    File.AppendAllText(Caminho, linha);
+                }
             }
             catch (Exception)
             {
