@@ -195,8 +195,16 @@ namespace NotificadorInatividade
             }
 
             avisoAberto = true;
-            MessageBox.Show("Você está inativo há " + segundos + " segundos.", "Aviso de inatividade", MessageBoxButtons.OK, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button1, MessageBoxOptions.DefaultDesktopOnly);
-            avisoAberto = false;
+
+            // A caixa com DefaultDesktopOnly trava a thread que chama o Show até o usuário clicar em OK.
+            // Por isso ela abre numa thread separada, e a tela e o monitoramento continuam funcionando.
+            Thread threadAviso = new Thread(() =>
+            {
+                MessageBox.Show("Você está inativo há " + segundos + " segundos.", "Aviso de inatividade", MessageBoxButtons.OK, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button1, MessageBoxOptions.DefaultDesktopOnly);
+                avisoAberto = false;
+            });
+            threadAviso.IsBackground = true;
+            threadAviso.Start();
         }
 
         private void AtualizarTempo(int segundos)
